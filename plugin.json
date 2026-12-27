@@ -1,0 +1,47 @@
+{
+  "name": "Trunkz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Trkz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "TRUNKZ",
+  "knobs": [
+    {
+      "parameter": 3,
+      "label": "Speed"
+    },
+    {
+      "parameter": 4,
+      "label": "Intens"
+    },
+    {
+      "parameter": 9,
+      "label": "Bark"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Bass"
+    },
+    {
+      "parameter": 1,
+      "label": "Treble"
+    },
+    {
+      "parameter": 8,
+      "label": "Circuit"
+    }
+  ],
+  "file32": "VST/trunkz-arm32.so",
+  "file64": "VST/trunkz-arm64.so",
+  "description": "The preamp of a suitcase electric piano: bass and treble, a little bark, and the stereo vibrato that pans with two lamps.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
